@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Page Pen</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>Page Pen</h1>
+
+    <button id="toggleDraw" class="primary">Enable drawing</button>
+
+    <div class="section">
+      <label for="thickness">Thickness: <span id="thicknessValue">4</span>px</label>
+      <input id="thickness" type="range" min="1" max="20" value="4" />
+    </div>
+
+    <div class="section">
+      <div class="label">Colors</div>
+      <div class="colors">
+        <button class="color active" data-color="#ff0000" style="background:#ff0000" aria-label="Red"></button>
+        <button class="color" data-color="#00a2ff" style="background:#00a2ff" aria-label="Blue"></button>
+        <button class="color" data-color="#00c853" style="background:#00c853" aria-label="Green"></button>
+        <button class="color" data-color="#ffd600" style="background:#ffd600" aria-label="Yellow"></button>
+        <button class="color" data-color="#ffffff" style="background:#ffffff;border:1px solid #ccc" aria-label="White"></button>
+        <button class="color" data-color="#000000" style="background:#000000" aria-label="Black"></button>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="clear">Clear drawing</button>
+      <button id="capture" class="primary">Area screenshot</button>
+    </div>
+
+    <p class="hint">Click “Area screenshot”, then drag a rectangle on the page. The PNG is saved automatically.</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
